@@ -1,4 +1,6 @@
-# gkd skill repo
+# gkd skill
+
+[![skills.sh](https://skills.sh/b/imohuan/gkd-skill)](https://skills.sh/imohuan/gkd-skill)
 
 给 Android 应用 **GKD** 写点击、滑动规则的 Agent 技能。
 
