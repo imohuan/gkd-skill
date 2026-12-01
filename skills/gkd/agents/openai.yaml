@@ -1,0 +1,6 @@
+interface:
+  display_name: "GKD 规则编写"
+  short_description: "用快照审查工具选节点、写选择器、静态诊断并交付 GKD 规则"
+  default_prompt: "Use $gkd to build and verify a GKD rule from the phone snapshot in the i.gkd.li inspect tool."
+
+
